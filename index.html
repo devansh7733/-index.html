@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Nitya 💖</title>
+</head>
+
+<body style="background:#fff0f6; font-family:Arial; margin:0; padding:10px;">
+
+<center>
+<h1 style="color:#e91e63;">For Nitya 🌷</h1>
+<p style="font-size:14px;">A tiny cute corner of warm vibes</p>
+<p style=\"color:#e91e63; font-weight:bold;\">Happy Valentine’s Day Nitya 💖</p>
+</center>
+
+<!-- Flip Style Card -->
+<details style="background:white; padding:12px; margin:10px; border-radius:15px; box-shadow:0 0 8px #ffc1d6;">
+<summary><b>Yellu!!! Tap here 💌</b></summary>
+<p>You have that rare vibe jo bina bole bhi achha feel de deti hai. This page is just a soft little smile for you.</p>
+</details>
+
+<!-- Interactive Slider With Real Result -->
+<div style="background:white; padding:12px; margin:10px; border-radius:15px;">
+<p><b>How special is Nitya today?</b></p>
+<input id="loveRange" type="range" min="0" max="100" value="50" style="width:100%;"
+ oninput="document.getElementById('rangeResult').innerHTML = results[this.value/20 | 0];">
+<p id="rangeResult" style="text-align:center; font-weight:bold;">Slide to see magic ✨</p>
+</div>
+
+<script>
+var results = [
+"Sweet like vanilla 🍦",
+"Brighter than the moon 🌙",
+"Cutest person alert 🌸",
+"Pure golden heart 💛",
+"Infinite + 1 special 💗"
+];
+
+function mood(type){
+ var box = document.getElementById('moodResult');
+ if(type==1) box.innerHTML = "Cloud mood: A calm day is waiting for you ☁️";
+ if(type==2) box.innerHTML = "Cute mood: Your smile can win any moment 🌸";
+ if(type==3) box.innerHTML = "Confident mood: Main character energy ⭐";
+}
+</script>
+
+<!-- Mood Tap Area With Results -->
+<div style="background:white; padding:12px; margin:10px; border-radius:15px;">
+<p><b>Your today mood (tap one):</b></p>
+<label><input type="radio" name="m" onclick="mood(1)"> Soft like clouds ☁️</label><br>
+<label><input type="radio" name="m" onclick="mood(2)"> Cute like you 🌸</label><br>
+<label><input type="radio" name="m" onclick="mood(3)"> Hero wali confident ⭐</label>
+
+<p id="moodResult" style="margin-top:10px; color:#d63384;"></p>
+</div>
+
+<!-- Surprise Box -->
+<details style="background:white; padding:12px; margin:10px; border-radius:15px;">
+<summary><b>Open surprise 🎁</b></summary>
+<p>
+Roses are red, skies are blue,<br>
+This little webpage is only for you,<br>
+I’m not a poet, still I tried a few,<br>
+Just to bring a small smile from you 😊
+</p>
+</details>
+
+<!-- New Interactive Additions Focused on Nitya Happiness -->
+
+<!-- Extra Cute Lines Section -->
+<div style="background:white; padding:12px; margin:10px; border-radius:15px;">
+<p><b>Just some warm thoughts for Nitya</b></p>
+<p style="line-height:1.6;">
+• You feel like a calm corner on a noisy day 🐾<br>
+• The way you talk is as gentle as a sleepy cat 🌸<br>
+• Normal moments turn softer around you ☁️<br>
+• If kindness had a shape, it would look a bit like you ✨<br>
+• May your days be as cozy as a kitten nap 💗<br>
+• Stay the same simple, real, cat‑loving soul 🌷
+</p>
+</div>
+
+
+<!-- Compliment From Her Side Feel -->
+<div style="background:white; padding:12px; margin:10px; border-radius:15px;">
+<p><b>Nitya’s Smile Booster</b></p>
+<p>Tap and read something gentle meant only to make you feel good:</p>
+<button onclick="document.getElementById('boost').innerHTML='You are doing better than you think 🌷'" style="margin:4px;">A Little Hope</button>
+<button onclick="document.getElementById('boost').innerHTML='It’s okay to be yourself, always 🌸'" style="margin:4px;">Stay You</button>
+<button onclick="document.getElementById('boost').innerHTML='Today is lucky because you exist ✨'" style="margin:4px;">Lucky Today</button>
+<p id="boost" style="color:#e91e63; margin-top:6px;"></p>
+</div>
+
+<!-- Tiny Appreciation Wall -->
+<div style="background:white; padding:12px; margin:10px; border-radius:15px;">
+<p><b>Mini Appreciation Wall for Nitya</b></p>
+<select id="appSelect" onchange="showGame(this.value); document.getElementById('wall').innerHTML=this.value" style="width:100%;">
+<option value="">Choose one line</option>
+<option value="Your laugh makes rooms lighter 😊">Your laugh makes rooms lighter 😊</option>
+<option value="You deserve calm and happy days 🌼">You deserve calm and happy days 🌼</option>
+<option value="Never doubt your worth ⭐">Never doubt your worth ⭐</option>
+</select>
+<p id="wall" style="margin-top:6px;"></p>
+</div>
+
+<!-- Gentle Interactive Moments For Nitya -->
+<div id="gameBox" style="background:white; padding:12px; margin:10px; border-radius:15px; display:none; position:relative;">
+<span style="position:absolute; top:4px; right:8px; font-size:10px; color:#888;">There’s a different moment for different appreciation ✿</span>
+<p><b>A soft little moment for you 🌸</b></p>
+
+<!-- Game for appreciation about laugh -->
+<div id="game1" style="display:none;">
+<p>Pet the virtual cat and it will compliment you 🐱</p>
+<button onclick="document.getElementById('catMsg').innerHTML='The cat says: your smile is warmer than sunshine ☀️'">🐾 Pet Cat</button>
+<p id="catMsg" style="margin-top:6px;"></p>
+</div>
+
+<!-- Game for calm days -->
+<div id="game2" style="display:none;">
+<p>Open a tiny comfort note</p>
+<button onclick="document.getElementById('calmMsg').innerHTML='Whatever is heavy today will become lighter 🌼'">Open Note</button>
+<p id="calmMsg" style="margin-top:6px;"></p>
+</div>
+
+<!-- Game for worth -->
+<div id="game3" style="display:none;">
+<p>Click for a random wish</p>
+<button onclick="pickWord()">Pick a word ✨</button>
+<p id="wordMsg" style="margin-top:6px;"></p>
+</div>
+</div>
+
+<script>
+function pickWord(){
+ var w=["Brave","Lovely","Kind","Enough","Precious"];
+ document.getElementById('wordMsg').innerHTML = w[Math.floor(Math.random()*w.length)];
+}
+
+function showGame(v){
+ document.getElementById('gameBox').style.display='block';
+ document.getElementById('game1').style.display='none';
+ document.getElementById('game2').style.display='none';
+ document.getElementById('game3').style.display='none';
+ if(v.indexOf('laugh')>-1) document.getElementById('game1').style.display='block';
+ if(v.indexOf('calm')>-1) document.getElementById('game2').style.display='block';
+ if(v.indexOf('worth')>-1) document.getElementById('game3').style.display='block';
+}
+</script>
+
+<!-- Little Care Reminder -->
+<div style="background:white; padding:12px; margin:10px; border-radius:15px;">
+<p><b>Care Reminder</b></p>
+<button onclick="care()">Tap for a gentle reminder</button>
+<p id="careBox" style="margin-top:6px; color:#d63384;"></p>
+</div>
+
+<script>
+function care(){
+ var c = [
+ 'Drink some water today 💧',
+ 'Take breaks and breathe slowly 🌿',
+ 'You don’t need to be perfect 🌙',
+ 'Choose your happiness first 🌷'
+ ];
+ document.getElementById('careBox').innerHTML = c[Math.floor(Math.random()*c.length)];
+}
+</script>
+
+<!-- Memory Tap Game -->
+
+<!-- Memory Tap Game -->
+<div style="background:white; padding:12px; margin:10px; border-radius:15px;">
+<p><b>Tap what reminds you of yourself:</b></p>
+<button onclick="document.getElementById('mem').innerHTML='Like soft evening sky 🌆'" style="margin:4px;">Sky</button>
+<button onclick="document.getElementById('mem').innerHTML='Like calm flowers 🌷'" style="margin:4px;">Flowers</button>
+<button onclick="document.getElementById('mem').innerHTML='Like warm sunlight ☀️'" style="margin:4px;">Sunlight</button>
+<p id="mem" style="color:#e91e63; margin-top:6px;"></p>
+</div>
+
+<!-- Mini Wish Generator -->
+<div style="background:white; padding:12px; margin:10px; border-radius:15px;">
+<p><b>Generate a wish for Nitya:</b></p>
+<button onclick="wish()">Tap for a wish ✨</button>
+<p id="wishBox" style="margin-top:6px; color:#d63384;"></p>
+</div>
+
+<script>
+function wish(){
+ var w = [
+ 'May today give you one extra reason to smile 😊',
+ 'May your day be as gentle as your voice 🌸',
+ 'May good things find you automatically ✨',
+ 'May you feel proud of yourself today 🌷'
+ ];
+ document.getElementById('wishBox').innerHTML = w[Math.floor(Math.random()*w.length)];
+}
+</script>
+
+<!-- Energy Meter -->
+<div style="background:white; padding:12px; margin:10px; border-radius:15px;">
+<p><b>Nitya positivity meter:</b></p>
+<button onclick="document.getElementById('energy').innerHTML='Level: 200% pure vibes 💖'">Check level</button>
+<p id="energy" style="margin-top:6px;"></p>
+</div>
+
+<!-- Compliment Tap -->
+<div style="background:white; padding:12px; margin:10px; border-radius:15px;">
+<p><b>Things that suit you:</b></p>
+<ul>
+<li>Your natural smile 😊</li>
+<li>Your kind voice 🌼</li>
+<li>Your simple style ✨</li>
+</ul>
+</div>
+
+
+
+
+
+<!-- Mini Game Feel -->
+<div style="background:white; padding:12px; margin:10px; border-radius:15px; text-align:center;">
+<p>Tap a button:</p>
+<button style="padding:8px; margin:5px;">One Smile 😊</button>
+<button style="padding:8px; margin:5px;">Respect 🌷</button>
+<button style="padding:8px; margin:5px;">Good Luck ✨</button>
+</div>
+
+<!-- Gentle Note -->
+<div style="background:white; padding:12px; margin:10px; border-radius:15px;">
+<p><b>Small Note</b></p>
+<p>Nitya, this little corner is just like a soft smile kept safe for you — light, kind and full of warm cat‑like comfort. May you always feel peaceful, loved by moments, and a little happier than before 🌸</p>
+</div>
+
+<footer>
+<center>
+<p style="font-size:12px; margin-top:15px;">Made with care by dev for nitya 💗</p>
+</center>
+</footer>
+
+</body>
+</html>
